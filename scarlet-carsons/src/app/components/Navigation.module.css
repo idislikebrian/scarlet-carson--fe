@@ -1,0 +1,28 @@
+
+.logo {
+    margin-bottom: 1rem;
+    position: fixed;
+    top: 2rem;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 20%;
+    margin-bottom: 2rem;
+}
+
+.tools {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    margin-top: 1rem;
+    justify-content: space-between;
+}
+
+.sections {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+}

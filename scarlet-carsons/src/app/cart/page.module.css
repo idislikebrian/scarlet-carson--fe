@@ -1,0 +1,159 @@
+.cartTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cartHeader th {
+  text-align: left;
+  font-weight: 600;
+  padding: 1rem;
+  border-bottom: 1px solid var(--foreground);
+}
+
+.cartRow td {
+  border-bottom: 1px solid var(--foreground);
+  padding: 1rem;
+  vertical-align: top;
+}
+
+.productCol {
+  width: 50vw;
+}
+
+.priceCol,
+.qtyCol,
+.subtotalCol {
+  width: 16vw;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.productInfo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.productImage {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.productInfoText {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.qtyCol input {
+  width: 100%;
+  padding: 0.4rem;
+  text-align: center;
+  border: 0.25px solid var(--foreground);
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  text-decoration: underline;
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 0;
+}
+
+.removeBtn:hover {
+  color: var(--foreground);
+}
+
+.cartFooter {
+  width: 30%;
+  margin-left: calc(70% - 2px);
+  padding: 1.5rem 1rem 4rem;
+  border-left: 2px dotted var(--foreground);
+}
+
+.cartFooterSubtotal {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cartFooterSubtotalText {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.cartAcceptanceText input {
+  margin-right: 0.5rem;
+}
+
+.cartUpdateBtn {
+    background-color: var(--background);
+    color: var(--button-primary);
+    border: var(--button-primary) 2px solid;
+    cursor: pointer;
+    padding: 0.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    height: 50px;
+    border-radius: 50px;
+    transition: all 0.2s ease-in-out;
+}
+
+.cartUpdateBtn:hover {
+    background-color: var(--button-primary);
+    color: var(--background);
+}
+
+.cartCheckoutBtn {
+    background-color: var(--button-primary);
+    color: var(--background);
+    border: var(--button-primary) 2px solid;
+    cursor: pointer;
+    padding: 0.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    height: 50px;
+    border-radius: 50px;
+    transition: all 0.2s ease-in-out;
+}
+
+.cartCheckoutBtn:hover {
+    background-color: var(--background);
+    color: var(--button-primary);
+}
+
+.cartTable {
+  table-layout: fixed;
+}
+.cartTable th:nth-child(1),
+.cartTable td:nth-child(1) { width: 50%; }
+.cartTable th:nth-child(2),
+.cartTable td:nth-child(2) { width: 20%; }
+.cartTable th:nth-child(3),
+.cartTable td:nth-child(3) { width: 15%; }
+.cartTable th:nth-child(4),
+.cartTable td:nth-child(4) { width: 15%; }
+
+/* alignments per column */
+.cartTable th:nth-child(1),
+.cartTable td:nth-child(1) {
+  text-align: left; /* product column */
+}
+
+.cartTable th:nth-child(2),
+.cartTable td:nth-child(2) {
+  text-align: right; /* price column */
+}
+
+.cartTable th:nth-child(3),
+.cartTable td:nth-child(3) {
+  text-align: center; /* quantity column */
+}
+
+.cartTable th:nth-child(4),
+.cartTable td:nth-child(4) {
+  text-align: right; /* subtotal column */
+}

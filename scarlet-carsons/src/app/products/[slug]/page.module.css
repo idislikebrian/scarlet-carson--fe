@@ -1,0 +1,147 @@
+.page {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--background);
+}
+
+.main {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  max-width: 900px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  background-color: var(--background);
+  padding: 2rem 1rem;
+}
+
+.content {
+  margin-top: 75px;
+  max-height: 55vh;
+  width: 100vw;
+  display: grid;
+  grid-template-columns: 0.75fr 1fr;
+  left: 0;
+  bottom: 0;
+  position: absolute;
+  padding: 0 1rem;
+}
+
+.productLink {
+  transition: all 0.2s ease-in-out;
+}
+
+.productLink:hover {
+  scale: 1.05;
+}
+
+.productContainer {
+  margin-top: 100px;
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.productContainer > * {
+  flex: 0 0 calc(25% - 1rem); /* 4 columns */
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  text-align: left;
+  gap: 1rem;
+  height: 45vh;
+  justify-content: space-between;
+  border-bottom: 2px dotted var(--foreground);
+}
+
+.productInfo {
+  display: grid;
+  grid-template-columns: 50% 50%;
+}
+
+.productImage {
+  display: grid;
+grid-template-columns: 60% 40%;
+}
+
+.productImageMain {
+    height: 100%;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+.productImageGallery {
+ border-left: 2px dotted var(--foreground);
+ overflow: hidden;
+ height: 100%;
+ height: 55vh;
+}
+
+.productImageGallery ul {
+list-style: none;
+display: grid;
+grid-template-columns: 1fr 1fr  ;
+gap: 1rem;
+}
+
+.productImageGallery li {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+
+.buyButton {
+  background-color: var(--background);
+  color: #00ff00;
+  border: #00ff00 2px solid;
+  cursor: pointer;
+  padding: 0.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  height: 50px;
+  border-radius: 50px;
+  transition: all 0.2s ease-in-out;
+}
+
+.buyButton:hover {
+  background-color: #00ff00;
+  color: var(--background);
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.serial {
+  font-size: 0.8rem;
+  font-family: Helvetica, sans-serif;
+}
+
+/* Enable hover only on non-touch devices */
+@media (hover: hover) and (pointer: fine) {
+  a.primary:hover {
+    background: var(--button-primary-hover);
+    border-color: transparent;
+  }
+
+  a.secondary:hover {
+    background: var(--button-secondary-hover);
+    border-color: transparent;
+  }
+}
+
+@media (max-width: 600px) {
+
+}
